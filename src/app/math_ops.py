@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 def bad_function():
     # This function is intentionally bad for SonarQube demo
     x = 1
@@ -9,9 +11,6 @@ def bad_function():
                 print('deeply nested!')
     unused_var = 42
     return None
-
-from __future__ import annotations
-
 def add(a: float, b: float) -> float:
     """Return the sum of a and b."""
     return a + b  

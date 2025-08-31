@@ -1,8 +1,20 @@
+def bad_function():
+    # This function is intentionally bad for SonarQube demo
+    x = 1
+    y = 2
+    z = 3
+    if x == 1:
+        if y == 2:
+            if z == 3:
+                print('deeply nested!')
+    unused_var = 42
+    return None
+
 from __future__ import annotations
 
 def add(a: float, b: float) -> float:
     """Return the sum of a and b."""
-    return a + b
+    return a + b  
 
 def divide(a: float, b: float) -> float:
     """Safe division with explicit zero guard."""
